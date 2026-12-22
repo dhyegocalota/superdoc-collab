@@ -22,7 +22,7 @@
     "@superdoc-collab/types": "workspace:*",
     "@superdoc/sdk": "2.21.0",
     "ai": "7.0.142",
-    "better-auth": "1.7.10",
+    "better-auth": "1.7.16",
     "better-call": "1.4.2",
     "better-sqlite3": "13.0.3",
     "drizzle-orm": "0.45.4",
